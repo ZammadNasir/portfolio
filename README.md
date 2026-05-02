@@ -1,20 +1,63 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 👋 Hi, I'm Zammad Nasir
 
-# Run and deploy your AI Studio app
+Frontend & React Native Developer with 2.5+ years of experience building production-grade web and mobile applications.
 
-This contains everything you need to run your app locally.
+I specialize in building **scalable, high-performance apps** with a strong focus on user experience, performance optimization, and real-world impact.
 
-View your app in AI Studio: https://ai.studio/apps/8e312779-c277-483c-af75-0864f10d7885
+---
 
-## Run Locally
+## 🚀 About Me
 
-**Prerequisites:**  Node.js
+* 💻 Frontend-focused engineer (React.js & React Native)
+* ⚡ Strong in performance optimization (Web Workers, lazy loading)
+* 📱 Experience building cross-platform mobile apps
+  
+---
 
+## 🛠️ Tech Stack
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+**Frontend & Mobile**
+React.js, React Native, JavaScript (ES6+), TypeScript
+
+**State & Data**
+Redux, Context API, REST APIs
+
+**Performance & UI**
+Material UI, Responsive Design, Lazy Loading, Web Workers
+
+**Mobile Native**
+SwiftUI (iOS Live Activities), In-App Purchases
+
+**Security & Systems**
+Encrypted Storage, Google CASA Compliance
+
+---
+
+## 📈 What I Focus On
+
+* Writing clean, scalable, maintainable code
+* Building real-world production systems (not just demo apps)
+* Performance optimization & smooth user experience
+* Security and reliability in applications
+
+---
+
+## 🌐 Portfolio & Links
+
+* 🔗 Portfolio: (Add your deployed link here)
+* 💼 LinkedIn: https://www.linkedin.com/in/zammad-nasir/
+* 💻 GitHub: https://github.com/ZammadNasir
+
+---
+
+## 📬 Contact Me
+
+📧 [zammadnasir@gmail.com](mailto:zammadnasir@gmail.com)
+
+---
+
+## ⚡ Fun Fact
+
+I enjoy turning complex systems into smooth, user-friendly experiences—and I’m always exploring better ways to optimize performance.
+
+---
