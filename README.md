@@ -28,9 +28,6 @@ Material UI, Responsive Design, Lazy Loading, Web Workers
 **Mobile Native**
 SwiftUI (iOS Live Activities), In-App Purchases
 
-**Security & Systems**
-Encrypted Storage, Google CASA Compliance
-
 ---
 
 ## 📈 What I Focus On
